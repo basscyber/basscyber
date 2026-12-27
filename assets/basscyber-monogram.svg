@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">BASSCYBER monogram P</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#17122d"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/><path d="M42 120H145L185 80H392" fill="none" stroke="#22d3ee" stroke-width="5" opacity=".45"/><path d="M470 392H367L327 432H120" fill="none" stroke="#8b5cf6" stroke-width="5" opacity=".45"/>
+<path d="M145 104H292C376 104 420 148 420 226C420 304 374 350 292 350H215V408H145V104Z" fill="none" stroke="url(#g)" stroke-width="27" stroke-linejoin="round"/>
+<path d="M215 174H286C325 174 347 191 347 227C347 263 325 280 286 280H215" fill="none" stroke="#e0f2fe" stroke-width="23" stroke-linecap="round"/>
+<circle cx="100" cy="120" r="8" fill="#22d3ee"/><circle cx="412" cy="392" r="8" fill="#a78bfa"/>
+</svg>
