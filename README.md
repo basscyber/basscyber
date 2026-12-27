@@ -7,8 +7,8 @@
 
 Building useful software with a focus on clean architecture, reliable systems, and security-minded engineering.
 
-[![GitHub](https://img.shields.io/badge/GitHub-77pablo-111827?style=for-the-badge&logo=github)](https://github.com/77pablo)
-[![Chile](https://img.shields.io/badge/Based_in-Chile-0e7490?style=for-the-badge)](https://github.com/77pablo)
+[![GitHub](https://img.shields.io/badge/GitHub-basscyber-111827?style=for-the-badge&logo=github)](https://github.com/basscyber)
+[![Chile](https://img.shields.io/badge/Based_in-Chile-0e7490?style=for-the-badge)](https://github.com/basscyber)
 
 </div>
 
@@ -44,11 +44,11 @@ I'm a software developer interested in designing, building, and improving applic
 
 | Project | Overview |
 |---|---|
-| [ZASS](https://github.com/77pablo/zass-app) | Marketplace application built for the Chilean market. |
-| [Estaciona](https://github.com/77pablo/estaciona-app) | Application focused on parking workflows. |
-| [Iglesia App](https://github.com/77pablo/iglesia-app) | Web application project. |
-| [PlanCompara](https://github.com/77pablo/Proyecto-Funciones-y-Matrices-Plancompara) | Software project focused on comparison and planning. |
-| [Bug Bounty Meta Journey](https://github.com/77pablo/bug-bounty-meta-journey) | Security research notes and learning journey. |
+| [ZASS](https://github.com/basscyber/zass-app) | Marketplace application built for the Chilean market. |
+| [Estaciona](https://github.com/basscyber/estaciona-app) | Application focused on parking workflows. |
+| [Iglesia App](https://github.com/basscyber/iglesia-app) | Web application project. |
+| [PlanCompara](https://github.com/basscyber/Proyecto-Funciones-y-Matrices-Plancompara) | Software project focused on comparison and planning. |
+| [Bug Bounty Meta Journey](https://github.com/basscyber/bug-bounty-meta-journey) | Security research notes and learning journey. |
 
 ## What I'm focused on
 
@@ -63,6 +63,6 @@ I'm a software developer interested in designing, building, and improving applic
 
 **Build with purpose. Engineer with care. Keep learning.**
 
-[GitHub profile](https://github.com/77pablo) · [Repositories](https://github.com/77pablo?tab=repositories)
+[GitHub profile](https://github.com/basscyber) · [Repositories](https://github.com/basscyber?tab=repositories)
 
 </div>
