@@ -34,9 +34,9 @@ I'm a software developer interested in designing, building, and improving applic
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
@@ -47,9 +47,14 @@ I'm a software developer interested in designing, building, and improving applic
 | Project | What it does |
 |---|---|
 | [ZASS](https://github.com/basscyber/zass-app) | Full-stack services marketplace for the Chilean market, with a .NET API, React frontend, and PostgreSQL/PostGIS. |
+| [Iglesia App](https://github.com/basscyber/iglesia-app) | Web application for organizing church-community workflows, with a Node.js/Express backend. |
 | [Estaciona](https://github.com/basscyber/estaciona-app) | Parking discovery prototype with an interactive map, filters, parking-cost calculator, and locally stored favorites. |
-| [PlanCompara](https://github.com/basscyber/Proyecto-Funciones-y-Matrices-Plancompara) | Web prototype that compares simulated mobile internet plans using piecewise linear functions and interactive charts. |
+| [Encuentra tu Mascota](https://github.com/basscyber/encuentra-mascota-app) | Expo/React Native application for lost-and-found pet reports, using Supabase services. |
 | [Bug Bounty Meta Journey](https://github.com/basscyber/bug-bounty-meta-journey) | Public learning journal focused on web security research, methodology, and lessons learned. |
+
+## Explore all projects
+
+The public portfolio is organized by category in the **[Project Index](PROJECTS.md)**, including applications, security research, automation experiments, APIs, and academic projects.
 
 ## Current focus
 
