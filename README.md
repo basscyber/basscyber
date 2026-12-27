@@ -16,13 +16,13 @@ Building useful software with a focus on clean architecture, reliable systems, a
 
 ## whoami
 
-I'm a software developer interested in designing, building, and improving applications end to end. My work spans full-stack development, backend systems, database-backed applications, automation, and security research.
+I'm a software developer interested in designing, building, and improving applications end to end. My work includes full-stack development, backend APIs, database-backed applications, practical web products, and application security research.
 
 - Designing maintainable application architectures.
 - Building web applications and APIs.
 - Working with relational databases and access control.
-- Exploring application security and vulnerability analysis.
-- Improving software quality through testing and careful review.
+- Applying testing and security-minded engineering practices.
+- Documenting technical decisions and learning through hands-on projects.
 
 ## Tech stack
 
@@ -33,29 +33,30 @@ I'm a software developer interested in designing, building, and improving applic
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 </div>
 
-## Featured work
+## Featured projects
 
-| Project | Overview |
+| Project | What it does |
 |---|---|
-| [ZASS](https://github.com/basscyber/zass-app) | Marketplace application built for the Chilean market. |
-| [Estaciona](https://github.com/basscyber/estaciona-app) | Application focused on parking workflows. |
-| [Iglesia App](https://github.com/basscyber/iglesia-app) | Web application project. |
-| [PlanCompara](https://github.com/basscyber/Proyecto-Funciones-y-Matrices-Plancompara) | Software project focused on comparison and planning. |
-| [Bug Bounty Meta Journey](https://github.com/basscyber/bug-bounty-meta-journey) | Security research notes and learning journey. |
+| [ZASS](https://github.com/basscyber/zass-app) | Full-stack services marketplace for the Chilean market, with a .NET API, React frontend, and PostgreSQL/PostGIS. |
+| [Estaciona](https://github.com/basscyber/estaciona-app) | Parking discovery prototype with an interactive map, filters, parking-cost calculator, and locally stored favorites. |
+| [PlanCompara](https://github.com/basscyber/Proyecto-Funciones-y-Matrices-Plancompara) | Web prototype that compares simulated mobile internet plans using piecewise linear functions and interactive charts. |
+| [Bug Bounty Meta Journey](https://github.com/basscyber/bug-bounty-meta-journey) | Public learning journal focused on web security research, methodology, and lessons learned. |
 
-## What I'm focused on
+## Current focus
 
 - Full-stack engineering and application architecture.
-- Secure-by-design development.
-- Testing, authorization, and software quality.
-- Building practical tools that solve real problems.
+- Secure-by-design development and authorization controls.
+- Testing, code quality, and maintainable systems.
+- Practical tools that solve real problems.
 
 ---
 
