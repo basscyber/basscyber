@@ -42,6 +42,18 @@ I'm a software developer interested in designing, building, and improving applic
 
 </div>
 
+## Cybersecurity & defensive monitoring
+
+### Mini-SIEM · Security monitoring lab
+
+A Python/Flask defensive-monitoring project focused on visibility into local system and network activity. It combines system metrics, process and connection history, file-event monitoring, security alerts, and structured exports.
+
+**Security use cases explored:** port-scan detection, brute-force detection, traffic-spike and connection-flood alerts, process activity history, and monitored-file events.
+
+<sub>Repository currently private. This is a local prototype/lab: it binds to localhost, its API is read-only by design at present, and it does not yet provide authentication or production-grade SIEM controls.</sub>
+
+This is the cybersecurity project I use to demonstrate defensive monitoring concepts and hands-on SIEM-oriented engineering.
+
 ## Featured projects
 
 | Project | What it does |
@@ -59,10 +71,10 @@ The public portfolio is organized by category in the **[Project Index](PROJECTS.
 
 ## Current focus
 
-- Full-stack engineering and application architecture.
-- Secure-by-design development and authorization controls.
-- Testing, code quality, and maintainable systems.
-- Practical tools that solve real problems.
+- Defensive security, SIEM-oriented monitoring, event analysis, and detection engineering.
+- Secure-by-design application development and authorization controls.
+- Full-stack engineering, backend architecture, and reliable APIs.
+- Automated testing, code quality, and maintainable systems.
 
 ---
 
