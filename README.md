@@ -35,6 +35,8 @@ I'm a software developer interested in designing, building, and improving applic
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -52,7 +54,7 @@ A Python/Flask defensive-monitoring project focused on visibility into local sys
 
 <sub>Repository currently private. This is a local prototype/lab: it binds to localhost, its API is read-only by design at present, and it does not yet provide authentication or production-grade SIEM controls.</sub>
 
-This is the cybersecurity project I use to demonstrate defensive monitoring concepts and hands-on SIEM-oriented engineering.
+It adds a practical defensive-security example to my portfolio, demonstrating hands-on work with monitoring, event analysis, and SIEM-oriented engineering.
 
 ## Featured projects
 
