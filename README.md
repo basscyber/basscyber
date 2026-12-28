@@ -51,6 +51,7 @@ I'm a software developer interested in designing, building, and improving applic
 | [Estaciona](https://github.com/basscyber/estaciona-app) | Parking discovery prototype with an interactive map, filters, parking-cost calculator, and locally stored favorites. |
 | [Encuentra tu Mascota](https://github.com/basscyber/encuentra-mascota-app) | Expo/React Native application for lost-and-found pet reports, using Supabase services. |
 | [Bug Bounty Meta Journey](https://github.com/basscyber/bug-bounty-meta-journey) | Public learning journal focused on web security research, methodology, and lessons learned. |
+| [JSONPlaceholder API](https://github.com/basscyber/jsonplaceholder-api) | Python CRUD client with modular structure, 52 documented unit tests, and a passing CI run. |
 
 ## Explore all projects
 
