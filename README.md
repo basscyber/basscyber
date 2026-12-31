@@ -52,7 +52,7 @@ A Python/Flask defensive-monitoring project focused on visibility into local sys
 
 **Security use cases explored:** port-scan detection, brute-force detection, traffic-spike and connection-flood alerts, process activity history, and monitored-file events.
 
-<sub>Repository currently private. This is a local prototype/lab: it binds to localhost, its API is read-only by design at present, and it does not yet provide authentication or production-grade SIEM controls.</sub>
+**[View the repository](https://github.com/basscyber/minisiem-windows)** · Runs locally on Windows, with operator authentication, CSRF protection, a strict Content Security Policy, and CI that includes real-browser login tests. It is a portfolio project, not a production SIEM.
 
 It adds a practical defensive-security example to my portfolio, demonstrating hands-on work with monitoring, event analysis, and SIEM-oriented engineering.
 
